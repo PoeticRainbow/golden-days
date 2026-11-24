@@ -17,7 +17,6 @@
   },
   "overlays": {
     "entries": [
-      {"directory": "old_lightmaps", "formats": [34, 35]},
       {
         "directory": "patch_21_4_item_definitions",
         "formats": [45, 420],
