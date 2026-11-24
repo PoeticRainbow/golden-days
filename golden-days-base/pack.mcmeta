@@ -1,9 +1,9 @@
 {
   "pack": {
     "description": "§6Golden Days §8- §2Base §7(Beta)\n§8by PoeticRainbow",
-    "pack_format": 15,
-    "supported_formats": [15, 420],
-    "min_format": 15,
+    "pack_format": 34,
+    "supported_formats": [34, 420],
+    "min_format": 34,
     "max_format": 420
   },
   "sodium": {
@@ -17,19 +17,7 @@
   },
   "overlays": {
     "entries": [
-      {"directory": "old_lightmaps", "formats": [15, 35]},
-      {
-        "directory": "patch_20_2_no_torch_obj",
-        "formats": [18, 420],
-        "min_format": 18,
-        "max_format": 420
-      },
-      {
-        "directory": "patch_20_3_bat_update",
-        "formats": [20, 420],
-        "min_format": 20,
-        "max_format": 420
-      },
+      {"directory": "old_lightmaps", "formats": [34, 35]},
       {
         "directory": "patch_21_4_item_definitions",
         "formats": [45, 420],
