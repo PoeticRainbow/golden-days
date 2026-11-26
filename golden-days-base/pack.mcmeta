@@ -31,6 +31,7 @@
       },
       {
         "directory": "patch_21_4_chest_fat",
+        "polytone_condition": "config('golden_days:chest_style') == 'beta'",
         "formats": [45, 420],
         "min_format": 45,
         "max_format": 420
@@ -165,15 +166,36 @@
         "max_format": 0
       },
       {
-        "directory": "mod_emf_option_chest_use_cem",
+        "directory": "mod_emf_option_chest_beta",
+        "polytone_condition": "config('golden_days:chest_style') == 'beta'",
+        "formats": [0, 0],
+        "min_format": 0,
+        "max_format": 0
+      },
+      {
+        "directory": "mod_emf_option_chest_beta_1_21_1",
+        "polytone_condition": "config('golden_days:chest_style') == 'beta' && modOn('minecraft', '(, 1.21.4)')",
+        "formats": [0, 0],
+        "min_format": 0,
+        "max_format": 0
+      },
+      {
+        "directory": "option_chest_entity_model",
         "polytone_condition": "config('golden_days:chest_style') != 'beta'",
         "formats": [0, 0],
         "min_format": 0,
         "max_format": 0
       },
       {
-        "directory": "mod_emf_option_chest_use_cem_1_21_1",
+        "directory": "option_chest_entity_model_1_21_1",
         "polytone_condition": "config('golden_days:chest_style') != 'beta' && modOn('minecraft', '(, 1.21.4)')",
+        "formats": [0, 0],
+        "min_format": 0,
+        "max_format": 0
+      },
+      {
+        "directory": "mod_emf_option_chest_modern",
+        "polytone_condition": "config('golden_days:chest_style') == 'modern' && modOn('entity_model_features')",
         "formats": [0, 0],
         "min_format": 0,
         "max_format": 0
