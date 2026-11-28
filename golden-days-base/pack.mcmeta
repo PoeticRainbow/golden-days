@@ -402,8 +402,8 @@
     "entries": [
       {
         "directory": "mod_neoforge",
-        "formats": [18, 420],
-        "min_format": 18,
+        "formats": [34, 420],
+        "min_format": 34,
         "max_format": 420
       }
     ]
