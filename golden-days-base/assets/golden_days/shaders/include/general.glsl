@@ -15,7 +15,14 @@ vec4 goldenDaysTexture(sampler2D source, vec2 uv, vec2 pixelSize) {
 vec3 goldenDaysLight(float light_level, float ambient) {
     // level range [0, 1], ambient range [0, 1]
     float darkness = 1.0 - light_level;
-    return vec3((1.0 - darkness) / (darkness * 3.0 + 1.0) * (1.0 - ambient) + ambient);
+    float light = (1.0 - darkness) / (darkness * 3.0 + 1.0);
+    #ifdef AMBIENT_LIGHT_TINT
+    vec3 ambient_light = ambient * AMBIENT_LIGHT_TINT;
+    return vec3(light) * (1.0 - ambient_light) + ambient_light;
+    #else
+    // BETA 1.7.3
+    return vec3(light * (1.0 - ambient) + ambient);
+    #endif
 }
 
 // -------------------

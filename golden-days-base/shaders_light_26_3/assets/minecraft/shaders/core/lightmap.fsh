@@ -4,6 +4,7 @@
 #define QUANTIZE_LIGHT 0
 #define OVERRIDE_AMBIENT 0
 
+#include <golden_days:options.glsl>
 #include <golden_days:general.glsl>
 
 layout(std140) uniform LightmapInfo {

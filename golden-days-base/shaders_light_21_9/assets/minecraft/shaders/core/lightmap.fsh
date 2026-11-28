@@ -3,6 +3,7 @@
 #define QUANTIZE_LIGHT 0
 #define OVERRIDE_AMBIENT 0
 
+#moj_import <golden_days:options.glsl>
 #moj_import <golden_days:general.glsl>
 
 layout(std140) uniform LightmapInfo {

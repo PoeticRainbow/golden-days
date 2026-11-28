@@ -18,3 +18,12 @@
 
 // Darkens the ambient occlusion in 26.4+
 #define DARKEN_AMBIENT_OCCLUSION
+
+// Changes the color of the ambient lighting (base lighting, before sky and block light)
+// Make sure only one of the following is selected since only one will be used.
+// 
+// Recreates the blue tint in darkness from very early LCE (<TU3)
+// #define AMBIENT_LIGHT_TINT vec3(0.625, 0.625, 1.0)
+// 
+// Recreates the purple tint in darkness from Adventure Update dev screenshots
+// #define AMBIENT_LIGHT_TINT vec3(1.0, 0.625, 1.0)
