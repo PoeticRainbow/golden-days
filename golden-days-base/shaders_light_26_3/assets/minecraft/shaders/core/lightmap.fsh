@@ -62,7 +62,7 @@ void main() {
         float ambient = (lightmapInfo.AmbientColor.r + lightmapInfo.AmbientColor.g + lightmapInfo.AmbientColor.b) / 3 + 0.01;
     #endif
 
-    vec3 color = vec3(goldenDaysLight(light_level, max(ambient, 0.05)));
+    vec3 color = goldenDaysLight(light_level, max(ambient, 0.05));
 
     // Apply boss overlay darkening effect
     color = mix(color, color * max(light_level, 0.4), lightmapInfo.BossOverlayWorldDarkeningFactor);
