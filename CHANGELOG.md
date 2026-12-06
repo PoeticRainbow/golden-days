@@ -3,6 +3,12 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+### New
+- More Deep Freeze content (26.4)
+  - Baby Frostbite texture
+- Version Display post effect, applicable with `/posteffect` (26.3+)
+
 ## [Golden Days 16.8 for 1.20+]
 ### New
 - Biome Colors option for Golden Days Alpha pack (WIP)
