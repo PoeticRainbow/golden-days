@@ -12,6 +12,7 @@
       "lightmap.fsh",
       "rendertype_clouds.fsh",
       "sky.fsh",
+      "terrain.vsh",
       "terrain.fsh"
     ]
   },
