@@ -1,10 +1,12 @@
 {
   "textures": [
-    "minecraft:generic_5",
-    "minecraft:generic_4",
-    "minecraft:generic_3",
-    "minecraft:generic_2",
-    "minecraft:generic_1",
-    "minecraft:generic_0"
+    "minecraft:geyser_poof_0",
+    "minecraft:geyser_poof_1",
+    "minecraft:geyser_poof_2",
+    "minecraft:geyser_poof_3",
+    "minecraft:geyser_poof_4",
+    "minecraft:geyser_poof_5",
+    "minecraft:geyser_poof_6",
+    "minecraft:geyser_poof_7"
   ]
 }
